@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Swing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Cormorant+Garamond:wght@400;600;700&family=Fredoka:wght@400;600;700&family=Nosifer&family=Bebas+Neue&family=Sora:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="mood-indicator" id="moodIndicator">
+            <span class="mood-emoji" id="moodEmoji"></span>
+        </div>
+
+        <header>
+            <h1 id="mainTitle"></h1>
+            <p class="tagline" id="tagline"></p>
+        </header>
+
+        <main>
+            <div class="mood-card" id="moodCard">
+                <div class="card-content">
+                    <h2 id="cardTitle"></h2>
+                    <p id="cardMessage"></p>
+                </div>
+            </div>
+
+            <div class="action-section">
+                <button class="mood-button" id="refreshBtn" onclick="location.reload()">
+                    <span id="buttonText"></span>
+                </button>
+                <p class="hint" id="hint"></p>
+            </div>
+
+            <div class="mood-facts">
+                <div class="fact-item" id="fact1"></div>
+                <div class="fact-item" id="fact2"></div>
+                <div class="fact-item" id="fact3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p id="footerText"></p>
+        </footer>
+
+        <div class="floating-elements" id="floatingElements"></div>
+    </div>
+
+    <script src="moods.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
